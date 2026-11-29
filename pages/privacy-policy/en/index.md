@@ -16,9 +16,10 @@ However, because the App displays advertisements, information needed to deliver 
 
 ## 2. Data entered in the App
 
-- Data you register in the App, such as assets, balances, records, memos, goals, and settings (including data imported from screenshots or CSV files), is stored on your device.
+- Data you register in the App, such as assets, balances, records, memos, goals, and settings (including data imported from screenshots, photos, or CSV files), is stored on your device.
 - This data is never sent to the Operator's servers. Only when you use **Export Data** or turn on **Also save to iCloud Drive** is it saved to the destination you choose or to your own iCloud Drive (see "5. Backup files").
 - No account is required to use the App, and the App does not ask for personal information such as your name or email address.
+- If iPhone backups (such as iCloud Backup) are turned on, the App's data is also included in those backups. iPhone backups are handled according to Apple Inc.'s terms and policies.
 - Deleting the App deletes the data stored on your device (including backups inside the App).
 
 ## 3. Communication with external services
@@ -55,15 +56,16 @@ If you turn on **Also save to iCloud Drive** under **Backup options** in the App
 - It is handled in iCloud Drive according to Apple Inc.'s terms and privacy policy. The Operator never obtains this file.
 - You can turn this off at any time, and you can delete saved files in the Files app.
 
-## 5-2. Importing from screenshots and CSV files
+## 5-2. Importing from screenshots, photos, and CSV files
 
-With **Data Import** in the App, you can read asset names and amounts from screenshots of balance screens in banking, brokerage, and other apps, or from CSV files, and register them.
+With the App's import features, you can read asset names and amounts from screenshots of balance screens in banking, brokerage, and other apps, from photos of passbooks or statements taken with the camera, or from CSV files, and register them.
 
 - When you import from screenshots, the App asks for permission to access your photo library. The App reads only the images you select.
+- When you import by taking a photo, the App asks for permission to use the camera. The photo is used only for reading and is saved neither in the App nor in your photo library.
 - Text in images is read on your device using an iOS feature (Vision). The images and the text read from them are not sent to the Operator or anywhere else.
 - After the import, the imported screenshots are deleted from your photo library. iOS shows a confirmation before deleting them. Deleted images can be recovered from **Recently Deleted** in the Photos app for 30 days.
 - CSV files are read on your device, and only the files you select are read.
-- You can change photo library access at any time in Settings → Privacy & Security → Photos on your iPhone.
+- You can change photo library and camera access at any time in Settings → Privacy & Security → Photos or Camera on your iPhone.
 
 ## 5-3. AI features (Apple Intelligence)
 
@@ -111,4 +113,4 @@ For inquiries about this Policy, please contact us by email from **Settings** �
 
 Email: inquiry@app.fubuki.info
 
-Established: November 15, 2026
+Established: November 29, 2026

@@ -18,7 +18,7 @@ Backups are under **Settings** → **Backup & Restore**.
 
 ## Local Backup
 
-Saves a copy of your current data inside the app. No file sharing is involved.
+Saves a copy of your current data inside the app. No file sharing is involved. Local backups are also included in your iPhone's iCloud Backup (device backup).
 
 ### Saving
 

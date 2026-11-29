@@ -11,7 +11,7 @@ Manage assets on the **Asset list** screen. Open it with the pencil icon at the 
 ## Adding an asset
 
 1. Tap **Add asset** in one of the following places.
-   - At the bottom right of the **By asset** tab on the **Input** tab
+   - **Add asset** below the list on the **By asset** tab of the **Input** tab
    - At the bottom right of the **Asset list** screen
    - At the end of the asset list that appears when you choose an asset (for example, on the **Quick entry** tab)
 2. On the **Add Asset** screen, set the following:
@@ -76,5 +76,5 @@ You can delete several assets at once.
 
 ## About the default assets
 
-When you first launch the app, three assets are provided: **Bank**, **Stocks**, and **Real Estate**. They are placed in the **Deposits & Cash**, **Stocks & Funds**, and **Real Estate** categories.
-You can freely edit or delete them. If you haven't renamed them, their names change to match the app's display language when you switch languages.
+What you choose under **What will you track?** in the intro shown at first launch is created as assets and placed in matching categories (→ [Getting Started](getting-started)). If you skip the intro, three assets are provided: **Bank**, **Stocks**, and **Real Estate**.
+You can freely edit or delete them. If you haven't renamed them, their names change to match the display language when you switch the app's or device's language.

@@ -2,7 +2,7 @@
 <!-- position: 15 -->
 <!-- description: The features available with Premium (subscription), and how to subscribe and cancel. -->
 
-Asset Manager is free to use. Subscribe to Premium to remove ads and unlock 5-year and all-time charts, auto backup and saving to iCloud Drive, yearly reports, detailed simulator estimates, and more.
+Asset Manager is free to use. Subscribe to Premium to remove ads and unlock 3-year, 5-year, and all-time charts, auto backup and saving to iCloud Drive, yearly reports, detailed simulator estimates, and more.
 
 ![Upgrade screen](https://raw.githubusercontent.com/shibatype1999/assett-manual/main/images/en/upgrade.png)
 
@@ -13,11 +13,11 @@ In addition to everything in the free version, you get the following.
 | Feature | Free | Premium |
 | --- | --- | --- |
 | Ads | Banner ads at the bottom of the screen | No ads |
-| Chart periods | 1M, 3M, 6M, 1Y, 3Y | Also 5Y, All, and Custom |
-| Dashboard "Total assets trend" periods | 6M, 1Y, 3Y | Also 5Y and All |
+| Chart periods | 1M, 3M, 6M, 1Y | Also 3Y, 5Y, All, and Custom |
+| Dashboard "Total assets trend" periods | 6M, 1Y | Also 3Y, 5Y, and All |
 | Backup | Local backup, restore from the list, import/export | Also auto backup and saving to iCloud Drive |
 | Monthly & yearly reports | This month's and last month's monthly reports | Also yearly reports and past monthly reports |
-| Simulators | Basic estimates | Bonus months, contribution increases, inflation, fixed-rate withdrawals, detailed mode, worked-back amounts, saved plans and **Plan vs. actual** |
+| Simulators | Basic estimates (**Compare with actual** covers the last year) | Bonus months, contribution increases, inflation, fixed-rate withdrawals, detailed mode, worked-back amounts, saved plans and **Plan vs. actual** |
 
 The number of assets, all chart types, custom currencies, Bitcoin and Ethereum, batch entry, data import, AI features, analysis (contributions & growth, performance, risk & return, projection to goal, currency impact, target mix, diversification, liquidity, diagnosis, and alerts), skins, and passcode lock are available without limits in the free version.
 
@@ -27,7 +27,7 @@ Premium features are marked with a lock icon in the app. Tapping one shows a mes
 
 Under **Settings** → **Upgrade**, choose **Monthly** or **Yearly**. Prices are shown on the Upgrade screen.
 
-When you subscribe for the first time, you get a **14-day free trial**.
+New subscribers get a **14-day free trial** (not available if you have used the free trial before).
 
 - After the free trial, the price of the selected plan is charged automatically.
 - Subscriptions renew automatically unless canceled at least 24 hours before the end of the current period (including the trial).
@@ -36,7 +36,7 @@ When you subscribe for the first time, you get a **14-day free trial**.
 
 1. Tap **Settings** → **Upgrade**.
 2. Choose **Monthly** or **Yearly**.
-3. Tap **Start 14-day free trial** and follow the on-screen instructions to complete the purchase.
+3. Tap **Start (first-time: 14-day free trial)** and follow the on-screen instructions to complete the purchase.
 
 When "Welcome to Premium!" appears, you're done. If the purchase is awaiting approval, Premium turns on automatically once it is approved.
 

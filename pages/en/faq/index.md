@@ -52,7 +52,12 @@ Choose the date on the **Calendar** tab of the **Input** tab and tap **Add a rec
 ### Q. Can I move data from another budgeting app or Excel?
 
 Yes. You can import assets and records in bulk from screenshots of banking or brokerage apps, or from CSV files exported from Excel, Numbers, or budgeting apps. With CSV, you can move past records too.
-→ [Data Import (Screenshots and CSV)](data-import)
+→ [Data Import (Screenshots, Photos, and CSV)](data-import)
+
+### Q. Can I record balances from a paper passbook or statement?
+
+Yes. Tap the image icon at the top right of the **Input** tab → **Take a photo** and photograph the passbook or statement to read and record the balance. The photo is kept neither in the app nor in your photo library.
+→ [Data Import (Screenshots, Photos, and CSV)](data-import)
 
 ### Q. I want to keep a closed account's records but leave it out of my total assets.
 
@@ -119,12 +124,12 @@ No. Apple Intelligence runs only on your device, and data such as your assets an
 
 ### Q. Can I use the app for free?
 
-Yes. Most features, including unlimited assets, all chart types, periods up to 3 years, custom currencies, batch entry, data import, AI features, analysis, basic simulator estimates, local backup, and import/export, are free. The free version shows ads at the bottom of the screen.
+Yes. Most features, including unlimited assets, all chart types, periods up to 1 year, custom currencies, batch entry, data import, AI features, analysis, basic simulator estimates, local backup, and import/export, are free. The free version shows ads at the bottom of the screen.
 → [Premium](premium)
 
 ### Q. What happens to my data if I cancel Premium?
 
-Your recorded data is kept. Premium features such as 5Y, All, and Custom chart periods, auto backup and saving to iCloud Drive, and yearly reports become unavailable, and ads are shown again.
+Your recorded data is kept. Premium features such as 3Y, 5Y, All, and Custom chart periods, auto backup and saving to iCloud Drive, and yearly reports become unavailable, and ads are shown again.
 
 ### Q. Can I turn off ads?
 
@@ -181,7 +186,7 @@ There is no way to recover the passcode. Deleting and reinstalling the app remov
 ### Q. Screenshots I imported have disappeared from Photos.
 
 When you import from screenshots, the imported images are automatically deleted from Photos. Deleted images can be recovered from **Recently Deleted** in the Photos app for 30 days.
-→ [Data Import (Screenshots and CSV)](data-import)
+→ [Data Import (Screenshots, Photos, and CSV)](data-import)
 
 ### Q. I accidentally deleted an asset or record.
 

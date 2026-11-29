@@ -38,10 +38,24 @@ This app records **balances as of a given date**, not income and expenses.
 
 ## First steps
 
-When you first launch the app, three assets (**Bank**, **Stocks**, and **Real Estate**) and default categories such as **Deposits & Cash** and **Stocks & Funds** are already set up.
+When you first launch the app, an **intro** is shown.
+
+![Intro](https://raw.githubusercontent.com/shibatype1999/assett-manual/main/images/en/onboarding.png)
+
+1. **Welcome** – Shows what the app can do. Tap **Get started**. If you're moving to a new phone, tap **New phone? Restore from a backup** to restore from a backup file.
+2. **Language and currency** – Check the display language and the **Base currency** (default currency) used to convert your total assets. You can change both later in **Settings**.
+3. **What will you track?** – Choose what you want to record from bank accounts, brokerage, tax-free investments, cash, points, crypto, foreign currency, real estate, and loans (liabilities). What you choose is created as assets (you can rename them later).
+4. **You're all set** – Tap **Enter a balance** to start the **first record** guide (3 steps) on the **Input** tab. Follow the on-screen guide to choose an asset, enter its current balance, and save.
+
+![What will you track?](https://raw.githubusercontent.com/shibatype1999/assett-manual/main/images/en/onboarding-kinds.png)
+
+You can skip the intro with **Skip**. To see it again, tap **Settings** → **Help** → **Show the intro again**.
+Default categories such as **Deposits & Cash** and **Stocks & Funds** are provided from the start.
+
+After that, use the app as follows.
 
 1. **Set up your assets**
-   On the **By asset** tab of the **Input** tab, tap **Add asset** at the bottom right to add your accounts as assets. You can delete assets you don't need.
+   On the **By asset** tab of the **Input** tab, tap **Add asset** below the list to add your accounts as assets. You can delete assets you don't need.
    With **Add several at once** on the **Asset list** screen, you can add several assets just by writing something like "Chase checking, Fidelity 401k".
    → [Managing Assets](assets), [AI Features](ai)
 2. **Record your balances**
@@ -49,7 +63,7 @@ When you first launch the app, three assets (**Bank**, **Stocks**, and **Real Es
    → [Recording Balances](recording)
 
    If you managed your assets in other apps or in Excel, you can import assets and past records in bulk from screenshots or CSV files.
-   → [Data Import (Screenshots and CSV)](data-import)
+   → [Data Import (Screenshots, Photos, and CSV)](data-import)
 3. **Check categories (optional)**
    Put assets into categories from the asset's edit screen or from **Settings** → **Categories**. You can also sort them all at once with **Auto-organize categories**.
    → [Grouping with Categories](categories)

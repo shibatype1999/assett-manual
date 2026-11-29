@@ -48,7 +48,7 @@ Initially, **Total Assets**, **Asset Breakdown**, and **Totals by asset** are sh
 
 > **Notes**
 > - "Month-over-month" compares with total assets on the same day one month earlier.
-> - **5Y** and **All** in **Total assets trend** are Premium features (→ [Premium](premium)).
+> - **3Y**, **5Y**, and **All** in **Total assets trend** are Premium features (→ [Premium](premium)).
 
 ### Switching between by asset and by category
 

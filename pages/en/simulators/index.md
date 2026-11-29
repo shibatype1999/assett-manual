@@ -44,7 +44,7 @@ The starting amount is filled in with your current recorded balance (total asset
 
 ### Compare with actual
 
-Choose **Compare with actual** to compare your actual balance with a plan that saves under those conditions from the **Plan start** (your first record or a date you choose). How far ahead of or behind the plan you are today is shown.
+Choose **Compare with actual** to compare your actual balance with a plan that saves under those conditions from the **Plan start** (your first record or a date you choose). How far ahead of or behind the plan you are today is shown. In the free version, records older than the free chart period (the last year) are not shown.
 
 ## Withdrawal simulator
 

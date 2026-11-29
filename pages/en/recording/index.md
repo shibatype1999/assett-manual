@@ -4,6 +4,8 @@
 
 You record balances on the **Input** tab (screen title **Asset input**). Use the tabs at the top of the screen to switch between four ways of recording. The tab you used last is selected the next time you open it.
 
+With the image icon at the top right, you can read balances from screenshots or photos of passbooks and record them (→ [Data Import (Screenshots, Photos, and CSV)](data-import)). The pencil icon opens **Asset list**.
+
 | Tab | Best for |
 | --- | --- |
 | Quick entry | Choosing an asset and quickly recording one balance at a time |
@@ -86,7 +88,7 @@ If you always record the same set of assets, for example on payday or at the end
 
 ### Editing or deleting a batch entry
 
-**Long-press** a batch entry on the **Batch** tab, or tap the pencil icon at the top right of the recording screen, to open the edit screen.
+Tap **Reorder / Edit** below the list on the **Batch** tab to switch to edit mode. Tap a card to open its edit screen, or drag "≡" on the right to reorder batch entries. Tap **Done** when finished. You can also open the edit screen with the pencil icon at the top right of the recording screen.
 To delete one, tap **Delete this batch entry** at the bottom of the edit screen. Deleting a batch entry doesn't delete records you have already saved.
 
 ## By asset: record from the list of assets
@@ -96,7 +98,7 @@ The **By asset** tab lists your assets.
 - Each asset shows its **latest balance** (in the asset's own currency) and, below it, the **month-over-month change** (the difference from one month ago and the rate of change). Increases are shown in green and decreases in red.
 - Assets you excluded from totals are shown dimmed (→ [Managing Assets](assets)).
 - Tap an asset to open its record list. Tap **New entry** at the bottom right of the list to open the **Add Record** screen and add a record for that asset.
-- Tap **Add asset** at the bottom right to add an asset. Tap the pencil icon at the top right to open **Asset list**, where you can edit, reorder, and delete assets (→ [Managing Assets](assets)).
+- Tap **Add asset** below the list to add an asset. Tap **Reorder / Edit** to open **Asset list**, where you can edit, reorder, and delete assets (→ [Managing Assets](assets)).
 
 ![By asset](https://raw.githubusercontent.com/shibatype1999/assett-manual/main/images/en/input-by-asset.png)
 
@@ -156,4 +158,4 @@ Add, rename, reorder, and delete subcategories under **Settings** → **Subcateg
 ## Moving from other apps
 
 You can also import records in bulk from screenshots of banking or brokerage apps, or from CSV files from spreadsheet software.
-→ [Data Import (Screenshots and CSV)](data-import)
+→ [Data Import (Screenshots, Photos, and CSV)](data-import)

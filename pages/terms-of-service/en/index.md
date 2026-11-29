@@ -47,7 +47,7 @@ These Terms are a translation of the Japanese version. If there is any discrepan
 1. The App's data is stored on the User's device (and, if the User chooses to export it or save it to iCloud Drive, also at that destination). The User is responsible for managing and backing up their data.
 2. If data is lost due to device failure or loss, deletion of the App, OS updates, or any other reason, the Operator cannot restore it.
 3. The Operator handles User information appropriately in accordance with the [Privacy Policy](../privacy-policy/en).
-4. The App does not access device features or information such as location, camera, microphone, or contacts. The App accesses the photo library, with the User's permission, only when the User imports data from screenshots. Files for backup or import are selected or shared only when the User performs that action.
+4. The App does not access device features or information such as location, microphone, or contacts. The App accesses the photo library and the camera, with the User's permission, only when the User imports data from screenshots or photos taken with the camera. Files for backup or import are selected or shared only when the User performs that action.
 5. When the User imports data from screenshots, the App deletes the imported screenshots from the photo library after iOS asks for confirmation. The User is responsible for saving or recovering any images still needed after deletion.
 
 ## Article 7 (Prohibited acts)
@@ -79,7 +79,7 @@ Copyrights and other intellectual property rights relating to the App belong to 
 
 1. The Operator does not guarantee that the App will be fit for any particular purpose of the User, that it will be free of defects, or that it will be available without interruption.
 2. Exchange rates, market prices, converted amounts, charts, estimated achievement dates, projections, simulations, analysis results (including expected returns, risk, paths by yearly return, and how long assets will last), and other information displayed in the App are reference values calculated from information obtained from external services, information bundled in the App, information entered by the User, and assumed conditions. They do not guarantee future investment results. The Operator does not guarantee the accuracy, completeness, or timeliness of such information.
-3. Suggestions and texts created by AI features, and asset names and amounts read from screenshots or CSV files, may contain errors. The User is responsible for checking them before registering or using them.
+3. Suggestions and texts created by AI features, and asset names and amounts read from screenshots, photos, or CSV files, may contain errors. The User is responsible for checking them before registering or using them.
 4. All internet data charges incurred in connection with the use of the App (including, but not limited to, fetching exchange rates and market prices, downloading and updating the App, purchasing and verifying Premium, and viewing pages such as Help and Contact) shall be borne by the User.
 5. Even if unintended data retransmission or additional communication occurs due to failures of the App, external services, or communication lines, or due to communication errors, the Operator will not compensate for data charges, except as provided in Article 11, paragraph 1.
 6. Data communication abroad (roaming) can be expensive. Data charges incurred when using the App abroad shall also be borne entirely by the User. The User is responsible for checking their mobile data and roaming settings.
@@ -117,4 +117,4 @@ Even if any provision of these Terms, or any part thereof, is held invalid or un
 2. These Terms are governed by the laws of Japan. However, this does not prevent the application of provisions of the laws of the country or region where the User resides that cannot be excluded by agreement (mandatory provisions).
 3. Any dispute relating to the App shall be subject to the exclusive jurisdiction, in the first instance, of the court having jurisdiction over the Operator's location.
 
-Established: November 15, 2026
+Established: November 29, 2026

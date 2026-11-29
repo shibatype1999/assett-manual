@@ -10,7 +10,7 @@ Asset Manager lets you record the balances of all your assets (bank deposits, st
 
 - **See your total assets at a glance** – Arrange panels such as total assets, asset breakdown, and month-over-month change on the dashboard.
 - **Record balances for each asset** – Register accounts such as bank or brokerage accounts as "assets" and record their balances by date. Besides quick entry one at a time, you can record several at once with batch entry or record from a calendar.
-- **Move from other apps** – Import assets and balances in bulk from screenshots of banking or brokerage apps, or from CSV files from Excel and other apps.
+- **Import from images and other apps** – Read balances from screenshots of banking or brokerage apps or photos of passbooks, or import assets and past records in bulk from CSV files from Excel and other apps.
 - **Group assets into categories** – Put similar assets into a "category" (e.g. Deposits & Cash, Stocks & Funds) and view charts by category.
 - **Use multiple currencies** – Foreign currencies, gold, crypto, and more are converted with automatically fetched rates and included in the total.
 - **Track trends with charts** – View changes with line, stacked, and bar charts, plus a change-factors chart.
@@ -35,7 +35,7 @@ All of your data is stored on your device. No account is required.
 7. [Viewing Asset Composition](en/asset-composition)
 8. [Currencies and Exchange Rates](en/currency)
 9. [Backing Up and Restoring Data](en/backup)
-10. [Data Import (Screenshots and CSV)](en/data-import)
+10. [Data Import (Screenshots, Photos, and CSV)](en/data-import)
 11. [AI Features (Apple Intelligence)](en/ai)
 12. [Analysis and Reports](en/analysis)
 13. [Simulators](en/simulators)

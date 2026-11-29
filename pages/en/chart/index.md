@@ -19,7 +19,7 @@ With **Custom**, set the start and end dates with the scroll wheels. The selecte
 
 > **Notes**
 > - If you use categories, switch with **By asset** / **By category** at the top. With **By category**, the **Asset** frame becomes **Category** and trends are shown per category (→ [Grouping with Categories](categories)).
-> - **5Y**, **All**, and **Custom** are Premium features (marked with a lock icon).
+> - **3Y**, **5Y**, **All**, and **Custom** are Premium features (marked with a lock icon). The free version shows up to one year.
 
 ## Switching chart types
 

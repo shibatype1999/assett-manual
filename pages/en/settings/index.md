@@ -146,6 +146,7 @@ If you haven't renamed the default assets and subcategories, their names change 
 ## Help
 
 - **Guide** – Opens this user guide.
+- **Show the intro again** – Shows the intro from the first launch again (language and currency, choosing what to track, and so on).
 - **Contact** – Opens the inquiry screen. Choose **Bug** or **Other** and tap **Contact us by email** to open your mail app. The address, subject, device model, OS version, and app version are filled in for you, so write your message and send it. None of your asset data is included. If no mail app can be opened, copy the address shown on the screen and email us.
 
 ## Details

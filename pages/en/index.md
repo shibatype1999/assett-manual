@@ -16,7 +16,7 @@ Asset: Net Worth Tracker lets you record the balances of all your assets (bank d
 - **Track trends with charts** – View changes with line, stacked, and bar charts, plus a change-factors chart.
 - **Look back at past composition** – Pick a date to see how your assets were distributed, as a pie chart or treemap.
 - **Set a goal** – Set an asset goal to see your progress, estimated achievement date, and a projection to the goal.
-- **Analysis and reports** – Check how your assets grow and how they are spread with contributions vs. growth, per-asset performance, a target mix, a portfolio diagnosis, monthly and yearly reports, and more.
+- **Analysis and reports** – Check how your assets grow and how they are spread with money in vs. value change, per-asset performance, a target mix, a portfolio diagnosis, monthly and yearly reports, and more.
 - **Simulators** – Estimate how your assets will develop with regular savings or withdrawals.
 - **Get help from AI** – With Apple Intelligence, add several assets at once, organize categories, and get this month's review and goal advice (it runs only on your device).
 - **Back up your data** – Save a copy inside the app, set up automatic backups, or export a file to iCloud Drive and other services. You can also encrypt it with a password.
@@ -45,5 +45,5 @@ All of your data is stored on your device. No account is required.
 
 ## Supported environment
 
-- iOS (iPhone)
+- iOS (iPhone). iPad is not supported.
 - The app is displayed in portrait orientation.

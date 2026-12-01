@@ -19,7 +19,7 @@ In addition to everything in the free version, you get the following.
 | Monthly & yearly reports | This month's and last month's monthly reports | Also yearly reports and past monthly reports |
 | Simulators | Basic estimates (**Compare with actual** covers the last year) | Bonus months, contribution increases, inflation, fixed-rate withdrawals, detailed mode, worked-back amounts, saved plans and **Plan vs. actual** |
 
-The number of assets, all chart types, custom currencies, Bitcoin and Ethereum, batch entry, data import, AI features, analysis (contributions & growth, performance, risk & return, projection to goal, currency impact, target mix, diversification, liquidity, diagnosis, and alerts), skins, and passcode lock are available without limits in the free version.
+The number of assets, all chart types, custom currencies, Bitcoin and Ethereum, batch entry, data import, AI features, analysis (money in & value change, performance, risk & return, projection to goal, currency impact, target mix, diversification, liquidity, diagnosis, and alerts), skins, and passcode lock are available without limits in the free version.
 
 Premium features are marked with a lock icon in the app. Tapping one shows a message; tap **View plans** to open the Upgrade screen.
 

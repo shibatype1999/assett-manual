@@ -33,6 +33,10 @@ If you choose **Follow system setting**, a currency based on your device's langu
 > If you change the default currency when you already have records, a confirmation appears.
 > The exchange rates saved with each record (see below) are for the previous default currency, so they can no longer be used. Past totals and charts are recalculated with the historical rates available, so they may differ from before or may not be shown correctly.
 
+## About rates
+
+Rates and prices shown in the app are market reference values (exchange rates are close to mid-market rates; gold is the international spot price converted). They differ from the buying and selling prices of banks, brokers, and bullion dealers, which include fees and taxes. To match your actual amounts, set a rate manually (→ "Setting rates manually" and "Gold valuation" below).
+
 ## Automatic exchange rates
 
 If any asset uses a currency other than your default currency, the app fetches the latest rates from the internet to convert amounts.

@@ -88,7 +88,7 @@ The App displays banner advertisements at the bottom of the screen using Google 
 - To deliver advertisements, information such as your IP address (and the approximate region estimated from it), device type and OS version, app information, and advertisement impressions and taps may be sent to Google.
 - Google uses this information to deliver advertisements, limit how often they are shown, measure their effectiveness, and prevent fraudulent activity. It is not used to select advertisements based on your interests.
 - Data you enter in the App, such as assets and balances, is not sent to Google or any other advertising provider.
-- Users in the European Economic Area (EEA), the UK, Switzerland, and similar regions are asked for consent to the use of information for advertising. If consent is not given, advertisements are displayed in a manner consistent with that choice, or not displayed.
+- Users in the European Economic Area (EEA), the UK, Switzerland, and similar regions are asked for consent to the use of information for advertising. If consent is not given, advertisements are displayed in a manner consistent with that choice, or not displayed. You can change your consent at any time under **Settings** → **Details** → **Ad privacy settings** in the App.
 - For how Google handles information, see [Google's Privacy Policy](https://policies.google.com/privacy) and [How Google uses information from sites or apps that use its services](https://policies.google.com/technologies/ads).
 
 ### How to stop advertisements

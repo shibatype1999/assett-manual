@@ -168,9 +168,9 @@ With Premium, turn on **Also save to iCloud Drive** under **Backup options** to 
 The **Savings simulator** under **Settings** estimates when you'll reach your goal from your contributions and returns. **Projection to goal** on the **Chart** tab shows when you'll reach it at your current pace.
 → [Simulators](simulators), [Analysis and Reports](analysis)
 
-### Q. Money paid into my brokerage account is counted as growth.
+### Q. Money paid into my brokerage account is counted as value change.
 
-**Contributions & Growth** counts changes in assets outside the **Deposits & Cash** category as growth. To count money paid into a brokerage account as a contribution, set **Monthly contribution** on the asset's edit screen, or attach the subcategory **Transfer in** to the record.
+**Money In & Value Change** counts changes in assets outside the **Deposits & Cash** category as value change. To count money paid into a brokerage account as money in, set **Monthly contribution** on the asset's edit screen, or attach the subcategory **Transfer in** to the record.
 → [Analysis and Reports](analysis)
 
 ### Q. What happens to my data if I delete the app?

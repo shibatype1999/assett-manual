@@ -44,7 +44,7 @@ Initially, **Total Assets**, **Asset Breakdown**, and **Totals by asset** are sh
 | Goal advice | A text about your progress toward the goal, when you can expect to reach it, and the monthly amount needed to reach it by your target year. → [AI Features](ai) |
 | Breakdown by currency | Subtotals per currency and their converted amounts in the default currency. |
 | Assets and liabilities | Total assets, total liabilities, and the difference (net worth). |
-| Exchange rates | For the foreign and custom currencies your assets use, the value of 1 unit in the default currency, and the last update time. |
+| Exchange rates | For the foreign and custom currencies your assets use, the value of 1 unit in the default currency, and the last update time. Rates are market reference values; actual trading prices differ. |
 
 > **Notes**
 > - "Month-over-month" compares with total assets on the same day one month earlier.

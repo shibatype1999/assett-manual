@@ -31,7 +31,7 @@ Use the buttons below the chart to switch chart types.
 | Stacked Chart | Stacks the amount of each asset (or category) as an **Asset Trend**. Liabilities are shown below zero. |
 | Bar Chart | Shows the amount of each asset (or category) as stacked bars. |
 | Change factors | Groups changes in balance by the subcategories attached to records (see below). |
-| Contributions & Growth | Splits the change during the period into contributions, withdrawals, and growth. → [Analysis and Reports](analysis) |
+| Money In & Value Change | Splits the change during the period into money in, money out, and value change. → [Analysis and Reports](analysis) |
 | Performance | Lists each asset's amount gained, rate, and contribution. → [Analysis and Reports](analysis) |
 | Risk & return | Plots each asset's yearly growth against its price swings (when a period of one year or longer is chosen). → [Analysis and Reports](analysis) |
 

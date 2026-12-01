@@ -1,12 +1,12 @@
 # Analysis and Reports
 <!-- position: 12 -->
-<!-- description: Contributions & growth, performance, risk & return, projection to your goal, currency impact, allocation analysis (target mix, diversification, liquidity, diagnosis), monthly and yearly reports, and alerts. -->
+<!-- description: Money in & value change, performance, risk & return, projection to your goal, currency impact, allocation analysis (target mix, diversification, liquidity, diagnosis), monthly and yearly reports, and alerts. -->
 
 You can analyze how your assets grow and how they are spread, based on the balances you record. Most analysis features are free (only yearly reports and monthly reports older than last month are Premium).
 
 | Feature | Where |
 | --- | --- |
-| Contributions & Growth, Performance, Risk & return | Chart types on the **Chart** tab |
+| Money In & Value Change, Performance, Risk & return | Chart types on the **Chart** tab |
 | Projection to goal | **Chart** tab |
 | Currency impact | Record list of foreign-currency and similar assets |
 | Target mix, Diversification, Liquidity, Diagnosis | **Allocation** tab |
@@ -20,17 +20,18 @@ You can analyze how your assets grow and how they are spread, based on the balan
 
 The following three can be chosen as chart types on the **Chart** tab (→ [Viewing Trends in Charts](chart)).
 
-### Contributions & Growth
+### Money In & Value Change
 
-![Contributions & Growth](https://raw.githubusercontent.com/shibatype1999/assett-manual/main/images/en/analysis-fund-flow.png)
+![Money In & Value Change](https://raw.githubusercontent.com/shibatype1999/assett-manual/main/images/en/analysis-fund-flow.png)
 
-Splits the change during the period into **Contributions**, **Withdrawals**, and **Growth**, so you can see the money you put in separately from the money gained (or lost) through investment.
+Splits the change during the period into **Money in**, **Money out**, and **Value change**, so you can see the money you put in separately from the money gained (or lost) through changes in market value.
 
-- Changes in assets in the **Deposits & Cash** category and in liabilities count as contributions and withdrawals; changes in other assets count as growth.
-- Cash held at the same financial institution as an investment asset (the part of the asset name before "(" is the same), such as cash in a brokerage account, is treated as part of the investment. Trades within the account cancel out, and dividends and fees count as growth.
-- To count money paid into a brokerage account as a contribution, set **Monthly contribution** on the asset's edit screen, or attach the subcategory **Transfer in** or **Transfer out** to records.
-- **Return (period)** and **Return (annual)** are also shown.
-- Contributions and withdrawals also include transfers between your registered accounts (such as automatic sweeps).
+- Changes in assets in the **Deposits & Cash** category and in liabilities count as money in and money out; changes in other assets count as value change.
+- Value change is the change in recorded market value, not profit or loss from buying and selling.
+- Cash held at the same financial institution as an investment asset (the part of the asset name before "(" is the same), such as cash in a brokerage account, is treated as part of the investment. Trades within the account cancel out, and dividends and fees count as value change.
+- To count money moved into a brokerage account as money in, set **Monthly contribution** on the asset's edit screen, or attach the subcategory **Transfer in** or **Transfer out** to records.
+- **Value change rate (period)** and **Value change rate (annual)** are also shown.
+- Money in and money out also include transfers between your registered accounts (such as automatic sweeps).
 
 ### Performance
 
@@ -38,7 +39,7 @@ Splits the change during the period into **Contributions**, **Withdrawals**, and
 
 Lists each asset's **amount gained, rate, and contribution** during the period. Sort by **Amount**, **Rate**, or **Contribution**.
 
-- The rate includes contributions. For assets with contributions or withdrawals, a "Growth only" rate is also shown.
+- The rate includes money in. For assets with money in or out, a "Value change only" rate is also shown.
 - Contribution is the amount gained as a share of total assets at the start of the period.
 
 ### Risk & return

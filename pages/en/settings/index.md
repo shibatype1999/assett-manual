@@ -152,5 +152,6 @@ If you haven't renamed the default assets and subcategories, their names change 
 ## Details
 
 - **Privacy Policy** / **Terms of Service** – Open the respective pages.
+- **Ad privacy settings** – Change your consent to the use of information for advertising. Shown only in regions where consent is required, such as the European Economic Area (EEA) and the UK.
 - **Licenses** – Shows the licenses of the open-source software used in the app.
 - **Version** – Shows the app version.

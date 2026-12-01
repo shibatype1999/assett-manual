@@ -1,8 +1,8 @@
-# Asset Manager User Guide
+# Asset: Net Worth Tracker User Guide
 <!-- position: 2 -->
-<!-- description: User guide for the Asset Manager app. -->
+<!-- description: User guide for the Asset - Net Worth Tracker app. -->
 
-Asset Manager lets you record the balances of all your assets (bank deposits, stocks, real estate, crypto, points, and more) in one place and track your total assets over time with charts.
+Asset: Net Worth Tracker lets you record the balances of all your assets (bank deposits, stocks, real estate, crypto, points, and more) in one place and track your total assets over time with charts.
 
 ![Dashboard](https://raw.githubusercontent.com/shibatype1999/assett-manual/main/images/en/dashboard.png)
 

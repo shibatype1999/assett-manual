@@ -1,10 +1,10 @@
 # Privacy Policy
 <!-- position: 1 -->
-<!-- description: Privacy policy of the Asset Manager app. -->
+<!-- description: Privacy policy of the Asset - Net Worth Tracker app. -->
 
 [日本語版](../privacy-policy)
 
-The operator (the "Operator") of the Asset Manager app (the "App") sets out this privacy policy (the "Policy") describing how user information is handled.
+The operator (the "Operator") of the Asset: Net Worth Tracker app (the "App") sets out this privacy policy (the "Policy") describing how user information is handled.
 
 This Policy is a translation of the Japanese version. If there is any discrepancy between the two, the Japanese version prevails.
 

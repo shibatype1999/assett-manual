@@ -2,7 +2,7 @@
 <!-- position: 11 -->
 <!-- description: Suggested settings for assets, adding several assets at once, auto-organizing categories, this month's review, and goal advice with Apple Intelligence. -->
 
-Asset Manager can use Apple Intelligence to help you register and organize assets, and to write short reviews and advice.
+Asset: Net Worth Tracker can use Apple Intelligence to help you register and organize assets, and to write short reviews and advice.
 
 Apple Intelligence **runs only on your device**. Data such as your assets and balances is never sent anywhere.
 

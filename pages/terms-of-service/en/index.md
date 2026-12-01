@@ -1,10 +1,10 @@
 # Terms of Service
 <!-- position: 1 -->
-<!-- description: Terms of service of the Asset Manager app. -->
+<!-- description: Terms of service of the Asset - Net Worth Tracker app. -->
 
 [日本語版](../terms-of-service)
 
-These Terms of Service (the "Terms") set out the conditions for using the Asset Manager app (the "App").
+These Terms of Service (the "Terms") set out the conditions for using the Asset: Net Worth Tracker app (the "App").
 
 These Terms are a translation of the Japanese version. If there is any discrepancy between the two, the Japanese version prevails (see Article 16).
 

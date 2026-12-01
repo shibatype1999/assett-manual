@@ -2,7 +2,7 @@
 <!-- position: 15 -->
 <!-- description: The features available with Premium (subscription), and how to subscribe and cancel. -->
 
-Asset Manager is free to use. Subscribe to Premium to remove ads and unlock 3-year, 5-year, and all-time charts, auto backup and saving to iCloud Drive, yearly reports, detailed simulator estimates, and more.
+Asset: Net Worth Tracker is free to use. Subscribe to Premium to remove ads and unlock 3-year, 5-year, and all-time charts, auto backup and saving to iCloud Drive, yearly reports, detailed simulator estimates, and more.
 
 ![Upgrade screen](https://raw.githubusercontent.com/shibatype1999/assett-manual/main/images/en/upgrade.png)
 

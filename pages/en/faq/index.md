@@ -1,6 +1,6 @@
 # FAQ
 <!-- position: 16 -->
-<!-- description: Frequently asked questions about Asset Manager. -->
+<!-- description: Frequently asked questions about the Asset - Net Worth Tracker app. -->
 
 ## Using the app
 

@@ -79,17 +79,24 @@ The App uses Apple Intelligence by Apple Inc. (an on-device model) to suggest as
 
 - The App does not use analytics tools.
 - The App uses the advertising service described in "6-2. Advertising" below.
-- The App does not ask for iOS "Allow Tracking" permission. It does not use the iOS advertising identifier (IDFA) to track you across apps and websites owned by other companies.
+- For advertising, the App asks for iOS "Allow Tracking" permission. **Only if you allow it**, information such as the iOS advertising identifier (IDFA) may be used for advertising-related tracking across apps and websites owned by other companies (see "6-2. Advertising" for details).
+- If you do not allow it, no tracking takes place and the advertising identifier (IDFA) is not used. You can use all features of the App without allowing it.
 
 ## 6-2. Advertising
 
-The App displays banner advertisements at the bottom of the screen using Google AdMob, an advertising service provided by Google LLC. The advertisements are not based on your interests (non-personalized ads). Advertisements are not displayed while you are using Premium.
+The App displays banner advertisements at the bottom of the screen using Google AdMob, an advertising service provided by Google LLC. Advertisements are not displayed while you are using Premium.
 
 - To deliver advertisements, information such as your IP address (and the approximate region estimated from it), device type and OS version, app information, and advertisement impressions and taps may be sent to Google.
-- Google uses this information to deliver advertisements, limit how often they are shown, measure their effectiveness, and prevent fraudulent activity. It is not used to select advertisements based on your interests.
+- Google uses this information to deliver advertisements, limit how often they are shown, measure their effectiveness, and prevent fraudulent activity.
 - Data you enter in the App, such as assets and balances, is not sent to Google or any other advertising provider.
 - Users in the European Economic Area (EEA), the UK, Switzerland, and similar regions are asked for consent to the use of information for advertising. If consent is not given, advertisements are displayed in a manner consistent with that choice, or not displayed. You can change your consent at any time under **Settings** → **Details** → **Ad privacy settings** in the App.
 - For how Google handles information, see [Google's Privacy Policy](https://policies.google.com/privacy) and [How Google uses information from sites or apps that use its services](https://policies.google.com/technologies/ads).
+
+### Tracking for advertising (only if you allow it)
+
+- **Only if you allow it** through iOS "Allow Tracking", information such as the iOS advertising identifier (IDFA) is sent to Google and may be combined with information from apps and websites owned by other companies to show advertisements tailored to your interests (personalized ads) and to measure their effectiveness.
+- If you do not allow it, the advertising identifier (IDFA) is not used, and advertisements that are not based on your interests (non-personalized ads) are displayed.
+- You can change this at any time in the iPhone **Settings** app → **Privacy & Security** → **Tracking**.
 
 ### How to stop advertisements
 
